@@ -1,8 +1,8 @@
 ## Our Goal:
 
- **Create an aepp-ecosystem for the launch of the aternity-blockchain**
-* Build an aepp-sdk and UX-Toolkit and docs, to empower aepp developers to build aepps with ease
-* Build lighthouse aepps, they should
+ **Create an aepp-ecosystem for the launch of the aeternity-blockchain**
+* Build an aepp-SDK as well as a UX-Toolkit and documentation, to empower other developers to build aepps for the aepp-ecosystem
+* Build lighthouse aepps which should
   * demonstrate features of the aeternity blockchain
   * deliver a frictionless UX and be a good example for other developers
   * be attractive and useful from day one (launch of the blockchain)
@@ -13,23 +13,22 @@
 
 ## From Idea to Implementation:
 
-* New ideas will go to the Aepp-Ecosystem Board, Ideas section
-* Ideas can go from Ideas to discussion if someone submits a proposal that can be discussed
-* Issues that need a decision will go to the Aepp-Ecosystem Board, discussion section
-* Urgent discussions, that need a decision can get a blocking label and must be assigned to someone who is able to make a decision or create work packages that create results that help with a decision
-* Discussions can go to the voting aepp to to collect community feedback
+1. New ideas will go to the Aepp-Ecosystem Board/ Ideas section
+2. Ideas can go from Ideas to discussion if someone submits a proposal that can be discussed
+3. Issues that need a decision will go to the Aepp-Ecosystem Board/ discussion section
+4. Urgent discussions, that need a decision can get a blocking label and must be assigned to someone, who is able to make a decision or create work packages which would create results that help with the decision
+* Discussions can go to the voting aepp to collect community feedback
 * Every Issue assigned to a Milestone must be assigned to a person
 
 ## How we plan our sprints
-* Checking and updating the road-map
-  * Adjust timings
-  * Identify sprint goal
-* Define a new milestone
-  * with a over arching goal that we want to achieve within the next two weeks
-* We create work packages as issues
-* We assign specific issues, to the milestone and estimate them
-* We assign bounties to issues
-* We assign responsibilities, Issue->Person
+* The road-map will get regualarly checked and updated, which means
+  * Adjust timing of tasks
+  * Identify current sprint goal
+* New milestones will be defined with an over arching goal that we want to achieve within the next two weeks
+* Work packages are created as issues
+* Specific issues are assigned to a new milestone and will get estimated (label S, M, L)
+* Bounties can be assigned to each issue
+* Responsibilities will get defined via the issues -> Person
 * Every project may also have an own project board, where issues can be related to user stories, and WP-signers can distribute the work
 
 
