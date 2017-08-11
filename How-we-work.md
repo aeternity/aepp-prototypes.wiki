@@ -17,8 +17,8 @@
 2. Ideas can go from Ideas to discussion if someone submits a proposal that can be discussed
 3. Issues that need a decision will go to the Aepp-Ecosystem Board/ discussion section
 4. Urgent discussions, that need a decision can get a blocking label and must be assigned to someone, who is able to make a decision or create work packages which would create results that help with the decision
-* Discussions can go to the voting aepp to collect community feedback
-* Every Issue assigned to a Milestone must be assigned to a person
+5. Discussions can go to the voting aepp to collect community feedback
+6. Every Issue assigned to a Milestone must be assigned to a person
 
 ## How we plan our sprints
 * The road-map will get regualarly checked and updated, which means
