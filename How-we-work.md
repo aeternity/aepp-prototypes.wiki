@@ -7,7 +7,7 @@
   * deliver a frictionless UX and be a good example for other developers
   * be attractive and useful from day one (launch of the blockchain)
   * have open sources so that other developers can copy useful parts
-  * have touch-points with off block-chain topics to help aeternity marketing
+  * have touch-points with off block-chain topics to make aeternity popular
 
 
 
